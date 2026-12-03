@@ -29,6 +29,7 @@ setup(
              'rov_controller = rov2027.rov_controller:main',
              'thrusters_mixer = rov2027.thrusters_mixer:main',
              'esp_commands_control = rov2027.esp_commands_control:main',
+                         'ros_to_esp = rov2027.ros_to_esp:main',
              
         ],
     },
