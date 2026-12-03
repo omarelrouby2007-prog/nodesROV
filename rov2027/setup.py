@@ -26,6 +26,7 @@ setup(
                 'console_scripts': [
             'joy_to_move = rov2027.joy_to_move:main',
             'rov_input = rov2027.rov_input:main',
+             'rov_controller = rov2027.rov_controller:main',
         ],
     },
 )
