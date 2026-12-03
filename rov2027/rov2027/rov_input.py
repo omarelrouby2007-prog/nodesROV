@@ -26,7 +26,7 @@ class RovInput(Node):
         self.level_pub = self.create_publisher(String, 'speed_level', 10)
         self.get_logger().info('RovInput started')
 
-    def pressed(self, buttons, i):  # لحظة الضغط بس
+    def pressed(self, buttons, i): # لحظة الضغط بس
         return bool(self.prev) and buttons[i] == 1 and self.prev[i] == 0
 
     def speed(self, value):
